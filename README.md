@@ -19,7 +19,7 @@ ValueLens(밸류렌즈)가 읽는 **유통·커머스 데이터 수집 저장소
 | | | `kosis.json` | 통계청 월평균 임금 지수 |
 | `data/commerce/db/` | 커머스 · DB | `chamgagyeok-csv.json` | 한국소비자원 참가격 CSV 요약 (고정) |
 | `data/commerce/api/` | 커머스 · API | `chamgagyeok.json` | 한국소비자원 참가격 전체 (매달 자료 API · 상품 × 판매처 체인 가격 · 최근 7개 자료 추이) |
-| | | `commons-images.json` | 위키미디어 커먼스 품목별 사진 (저작자·라이선스 포함) |
+| | | `commons-images.json` | 위키미디어 커먼스 상품별 사진 — 상품마다 다른 사진 (검색어: `config/commons-terms.json`, 저작자·라이선스 포함) |
 | `data/` | 목록 | `manifest.json` | 소스 목록·분류·상태·수집일 |
 | `data/distribution/db/` | 유통 · DB | (수집 때 생성) | 실제 가격 상품 60개의 원가 변동 지표 후보 `../cost-drivers.json` |
 

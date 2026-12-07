@@ -1,0 +1,1660 @@
+{
+"note": "상품명에 이 낱말이 들어 있으면 그 영어 검색어로 커먼스 사진을 찾아요 (긴 낱말 우선). 없으면 품목 검색어를 써요.",
+"terms": [
+[
+"식초",
+"vinegar bottle"
+],
+[
+"사과식초",
+"apple cider vinegar"
+],
+[
+"현미식초",
+"rice vinegar"
+],
+[
+"참깨",
+"roasted sesame seeds"
+],
+[
+"볶음참깨",
+"sesame seeds"
+],
+[
+"멸치액젓",
+"fish sauce"
+],
+[
+"까나리액젓",
+"fish sauce bottle"
+],
+[
+"액젓",
+"fish sauce"
+],
+[
+"와사비",
+"wasabi"
+],
+[
+"연와사비",
+"wasabi paste"
+],
+[
+"다시다",
+"beef stock powder"
+],
+[
+"맛선생",
+"soup stock powder"
+],
+[
+"고춧가루",
+"gochugaru red pepper powder"
+],
+[
+"단호박",
+"kabocha squash"
+],
+[
+"퓨레",
+"vegetable puree baby food"
+],
+[
+"양파",
+"onions"
+],
+[
+"무(",
+"korean radish"
+],
+[
+"배추",
+"napa cabbage"
+],
+[
+"감자",
+"potatoes"
+],
+[
+"밤고구마",
+"sweet potatoes"
+],
+[
+"호박고구마",
+"sweet potato"
+],
+[
+"당근",
+"carrots"
+],
+[
+"대파",
+"green onion leek"
+],
+[
+"애호박",
+"zucchini"
+],
+[
+"깻잎",
+"perilla leaves"
+],
+[
+"적상추",
+"red leaf lettuce"
+],
+[
+"오이",
+"cucumbers"
+],
+[
+"마늘",
+"peeled garlic"
+],
+[
+"시금치",
+"spinach"
+],
+[
+"양송이버섯",
+"button mushrooms"
+],
+[
+"양배추",
+"cabbage"
+],
+[
+"풋고추",
+"green chili peppers"
+],
+[
+"쪽파",
+"scallions"
+],
+[
+"느타리버섯",
+"oyster mushrooms"
+],
+[
+"라떼",
+"caffe latte bottle"
+],
+[
+"커피믹스",
+"instant coffee mix"
+],
+[
+"카페믹스",
+"instant coffee sticks"
+],
+[
+"모카골드",
+"instant coffee"
+],
+[
+"네스프레소",
+"nespresso capsules"
+],
+[
+"돌체구스토",
+"dolce gusto capsules"
+],
+[
+"아메리카노",
+"americano coffee"
+],
+[
+"콜드브루",
+"cold brew coffee"
+],
+[
+"맥스웰",
+"instant coffee jar"
+],
+[
+"수프리모",
+"coffee cup"
+],
+[
+"하얀설탕",
+"white sugar"
+],
+[
+"갈색설탕",
+"brown sugar"
+],
+[
+"흑설탕",
+"dark brown sugar"
+],
+[
+"황설탕",
+"raw cane sugar"
+],
+[
+"자일로스",
+"sugar cubes"
+],
+[
+"올리고당",
+"syrup"
+],
+[
+"물엿",
+"corn syrup"
+],
+[
+"게토레이",
+"sports drink bottle"
+],
+[
+"파워에이드",
+"powerade"
+],
+[
+"포카리스웨트",
+"pocari sweat"
+],
+[
+"프로틴",
+"protein shake"
+],
+[
+"베지밀",
+"soy milk"
+],
+[
+"두유",
+"soy milk carton"
+],
+[
+"비타500",
+"vitamin drink"
+],
+[
+"비타파워",
+"energy drink bottle"
+],
+[
+"오로나민",
+"oronamin c"
+],
+[
+"컨디션",
+"hangover drink"
+],
+[
+"깨수깡",
+"health drink"
+],
+[
+"여명808",
+"herbal drink"
+],
+[
+"뉴케어",
+"nutrition drink"
+],
+[
+"소면",
+"somen noodles"
+],
+[
+"우동",
+"udon"
+],
+[
+"물냉면",
+"naengmyeon"
+],
+[
+"비빔냉면",
+"bibim naengmyeon"
+],
+[
+"평양냉면",
+"pyongyang naengmyeon"
+],
+[
+"당면",
+"glass noodles dangmyeon"
+],
+[
+"냉면",
+"cold noodles"
+],
+[
+"미역",
+"wakame seaweed"
+],
+[
+"그라브락스",
+"gravlax"
+],
+[
+"연어",
+"salmon fillet"
+],
+[
+"고등어",
+"mackerel"
+],
+[
+"흰다리새우",
+"whiteleg shrimp"
+],
+[
+"새우",
+"shrimp"
+],
+[
+"오징어",
+"squid"
+],
+[
+"갈치",
+"hairtail fish"
+],
+[
+"참조기",
+"yellow croaker"
+],
+[
+"대하",
+"fleshy prawn"
+],
+[
+"부세",
+"croaker fish"
+],
+[
+"3겹",
+"toilet paper rolls"
+],
+[
+"화장지",
+"toilet paper"
+],
+[
+"미용티슈",
+"facial tissue box"
+],
+[
+"손소독티슈",
+"wet wipes"
+],
+[
+"돈까스",
+"tonkatsu"
+],
+[
+"돈카츠",
+"pork cutlet"
+],
+[
+"핫도그",
+"corn dog"
+],
+[
+"너겟",
+"chicken nuggets"
+],
+[
+"용가리",
+"chicken nuggets dinosaur"
+],
+[
+"볶음밥",
+"fried rice"
+],
+[
+"중력",
+"flour bag"
+],
+[
+"박력",
+"cake flour"
+],
+[
+"강력",
+"bread flour"
+],
+[
+"찰밀가루",
+"wheat flour"
+],
+[
+"부침가루",
+"pancake mix"
+],
+[
+"우리밀",
+"whole wheat flour"
+],
+[
+"밀가루",
+"flour"
+],
+[
+"컵반",
+"rice bowl gukbap"
+],
+[
+"햇반",
+"instant rice"
+],
+[
+"오뚜기밥",
+"cooked rice"
+],
+[
+"김치볶음밥",
+"kimchi fried rice"
+],
+[
+"제육덮밥",
+"jeyuk deopbap"
+],
+[
+"소고기죽",
+"beef rice porridge"
+],
+[
+"전복죽",
+"abalone porridge"
+],
+[
+"신라면",
+"shin ramyun"
+],
+[
+"진라면",
+"ramyeon"
+],
+[
+"너구리",
+"neoguri"
+],
+[
+"안성탕면",
+"korean instant noodles"
+],
+[
+"삼양라면",
+"samyang ramen"
+],
+[
+"참깨라면",
+"cup noodles"
+],
+[
+"열라면",
+"spicy ramen"
+],
+[
+"틈새라면",
+"instant ramen"
+],
+[
+"맛있는라면",
+"ramen noodles"
+],
+[
+"해물라면",
+"seafood ramen"
+],
+[
+"크린랩(",
+"plastic wrap"
+],
+[
+"지퍼백",
+"zipper bag"
+],
+[
+"지퍼락",
+"ziploc bag"
+],
+[
+"롤백",
+"plastic bags roll"
+],
+[
+"종이호일",
+"parchment paper"
+],
+[
+"호일",
+"aluminium foil"
+],
+[
+"크린백",
+"plastic bag"
+],
+[
+"해나루쌀",
+"rice grains"
+],
+[
+"현미",
+"brown rice"
+],
+[
+"진미",
+"white rice"
+],
+[
+"의성진쌀",
+"rice sack"
+],
+[
+"이천쌀",
+"korean rice"
+],
+[
+"금물쌀",
+"rice field"
+],
+[
+"오대쌀",
+"uncooked rice"
+],
+[
+"진상미",
+"rice bag"
+],
+[
+"흰우유",
+"milk carton"
+],
+[
+"맛있는우유",
+"glass of milk"
+],
+[
+"매일우유",
+"milk bottle"
+],
+[
+"파스퇴르우유",
+"milk"
+],
+[
+"소화가잘되는",
+"lactose free milk"
+],
+[
+"저지방",
+"low fat milk"
+],
+[
+"산양우유",
+"goat milk"
+],
+[
+"아인슈타인",
+"milk pack"
+],
+[
+"대니쉬우유",
+"milk glass"
+],
+[
+"유부초밥",
+"inarizushi"
+],
+[
+"단무지",
+"danmuji pickled radish"
+],
+[
+"김밥용",
+"gimbap"
+],
+[
+"크래미",
+"crab stick"
+],
+[
+"델리햄",
+"ham slices"
+],
+[
+"식용유",
+"cooking oil"
+],
+[
+"콩기름",
+"soybean oil"
+],
+[
+"카놀라유",
+"canola oil"
+],
+[
+"포도씨유",
+"grapeseed oil"
+],
+[
+"유정란",
+"brown eggs"
+],
+[
+"달걀",
+"eggs"
+],
+[
+"계란",
+"eggs carton"
+],
+[
+"목초란",
+"free range eggs"
+],
+[
+"몬스터",
+"monster energy"
+],
+[
+"스프라이트",
+"sprite soda"
+],
+[
+"핫식스",
+"energy drink can"
+],
+[
+"탄산수",
+"sparkling water"
+],
+[
+"칠성사이다",
+"lemon lime soda"
+],
+[
+"레드불",
+"red bull"
+],
+[
+"아몬드캔디",
+"almond candy"
+],
+[
+"하리보",
+"haribo gummy bears"
+],
+[
+"목캔디",
+"throat lozenges"
+],
+[
+"자일리톨",
+"chewing gum"
+],
+[
+"후라보노",
+"gum"
+],
+[
+"꿈틀이",
+"gummy worms"
+],
+[
+"박카스맛젤리",
+"jelly candy"
+],
+[
+"마이구미",
+"gummy candy"
+],
+[
+"비타500젤리",
+"jelly"
+],
+[
+"버터",
+"butter"
+],
+[
+"마가린",
+"margarine"
+],
+[
+"무염버터",
+"unsalted butter"
+],
+[
+"앵커버터",
+"butter block"
+],
+[
+"언더웨어",
+"adult diaper"
+],
+[
+"안심패드",
+"incontinence pad"
+],
+[
+"하기스",
+"baby diapers"
+],
+[
+"기저귀",
+"diaper"
+],
+[
+"크림빵",
+"cream bun"
+],
+[
+"단팥빵",
+"anpan red bean bun"
+],
+[
+"버터롤",
+"butter rolls"
+],
+[
+"모닝롤",
+"dinner rolls"
+],
+[
+"보름달",
+"cream cake korean"
+],
+[
+"만쥬",
+"manju"
+],
+[
+"우유식빵",
+"milk bread loaf"
+],
+[
+"식빵",
+"sliced bread"
+],
+[
+"스팸",
+"spam can"
+],
+[
+"베이컨",
+"bacon"
+],
+[
+"슬라이스햄",
+"sliced ham"
+],
+[
+"불고기햄",
+"ham"
+],
+[
+"카레",
+"japanese curry"
+],
+[
+"짜장",
+"jajang sauce"
+],
+[
+"백세카레",
+"curry rice"
+],
+[
+"비프카레",
+"beef curry"
+],
+[
+"자유시간",
+"chocolate bar"
+],
+[
+"ABC초코",
+"chocolate candies"
+],
+[
+"드림카카오",
+"dark chocolate"
+],
+[
+"가나",
+"milk chocolate bar"
+],
+[
+"웨이프로틴",
+"chocolate protein drink"
+],
+[
+"핫브레이크",
+"chocolate wafer bar"
+],
+[
+"투게더",
+"vanilla ice cream tub"
+],
+[
+"메로나",
+"melon ice cream bar"
+],
+[
+"돼지바",
+"ice cream bar"
+],
+[
+"월드콘",
+"ice cream cone"
+],
+[
+"바밤바",
+"ice pop"
+],
+[
+"부라보콘",
+"vanilla cone"
+],
+[
+"싸만코",
+"taiyaki ice cream"
+],
+[
+"어묵",
+"fish cake eomuk"
+],
+[
+"어묵탕",
+"odeng soup"
+],
+[
+"맛살",
+"imitation crab"
+],
+[
+"게맛살",
+"surimi sticks"
+],
+[
+"홈키파",
+"insecticide spray"
+],
+[
+"페브리즈",
+"febreze"
+],
+[
+"컴배트",
+"insect spray can"
+],
+[
+"에프킬라",
+"aerosol spray"
+],
+[
+"습기제로",
+"dehumidifier box"
+],
+[
+"물먹는하마",
+"moisture absorber"
+],
+[
+"분유",
+"infant formula"
+],
+[
+"이유식",
+"baby food"
+],
+[
+"진밥",
+"rice porridge baby"
+],
+[
+"아기밀",
+"baby meal"
+],
+[
+"육개장",
+"yukgaejang"
+],
+[
+"곰탕",
+"gomtang"
+],
+[
+"미역국",
+"miyeok guk"
+],
+[
+"미역국밥",
+"seaweed soup rice"
+],
+[
+"쌈장",
+"ssamjang"
+],
+[
+"토장",
+"doenjang"
+],
+[
+"된장",
+"soybean paste"
+],
+[
+"케찹",
+"tomato ketchup"
+],
+[
+"마요네즈",
+"mayonnaise"
+],
+[
+"오리엔탈드레싱",
+"salad dressing"
+],
+[
+"발사믹",
+"balsamic dressing"
+],
+[
+"새우깡",
+"shrimp crackers"
+],
+[
+"참크래커",
+"crackers"
+],
+[
+"포카칩",
+"potato chips"
+],
+[
+"아이비",
+"biscuits"
+],
+[
+"포테토칩",
+"potato crisps"
+],
+[
+"유과",
+"yugwa"
+],
+[
+"콘푸로스트",
+"frosted flakes"
+],
+[
+"콘푸라이트",
+"corn flakes"
+],
+[
+"에너지바",
+"granola bar"
+],
+[
+"스페셜K",
+"breakfast cereal"
+],
+[
+"아이시스",
+"bottled water"
+],
+[
+"삼다수",
+"mineral water bottle"
+],
+[
+"트리트먼트",
+"hair conditioner"
+],
+[
+"헤어트리트먼트",
+"hair treatment"
+],
+[
+"카스",
+"beer bottle"
+],
+[
+"에일",
+"wheat beer"
+],
+[
+"하이트",
+"beer can"
+],
+[
+"테라",
+"lager beer"
+],
+[
+"바디워시",
+"body wash"
+],
+[
+"바디밀크",
+"body lotion"
+],
+[
+"AAA",
+"aaa batteries"
+],
+[
+"AA(",
+"aa batteries"
+],
+[
+"건전지",
+"alkaline batteries"
+],
+[
+"락스",
+"bleach bottle"
+],
+[
+"욕실용",
+"bathroom cleaner"
+],
+[
+"후로랄파인",
+"cleaning spray"
+],
+[
+"세정제",
+"cleaning products"
+],
+[
+"선세럼",
+"sunscreen bottle"
+],
+[
+"베드타임",
+"baby lotion"
+],
+[
+"선크림",
+"sunscreen"
+],
+[
+"베이비로션",
+"baby lotion bottle"
+],
+[
+"로션",
+"lotion bottle"
+],
+[
+"페이스",
+"face cream"
+],
+[
+"요플레",
+"yogurt cups"
+],
+[
+"불가리스",
+"drinkable yogurt"
+],
+[
+"요구르트",
+"yakult"
+],
+[
+"이오",
+"yogurt drink"
+],
+[
+"요거트",
+"plain yogurt"
+],
+[
+"액체세제",
+"liquid laundry detergent"
+],
+[
+"실내건조",
+"laundry detergent"
+],
+[
+"파워젤",
+"detergent bottle"
+],
+[
+"분말세제",
+"powder detergent"
+],
+[
+"베이킹소다",
+"baking soda"
+],
+[
+"패드",
+"pet pee pad"
+],
+[
+"DOG",
+"dog food"
+],
+[
+"CAT",
+"cat food"
+],
+[
+"항균폼",
+"hand wash foam"
+],
+[
+"비누",
+"soap bar"
+],
+[
+"뷰티바",
+"bar soap"
+],
+[
+"스위트로즈",
+"rose soap"
+],
+[
+"핸드워시",
+"hand soap"
+],
+[
+"황도",
+"canned peaches"
+],
+[
+"파인애플",
+"pineapple slices"
+],
+[
+"슬라이스",
+"canned fruit"
+],
+[
+"딸기잼",
+"strawberry jam"
+],
+[
+"벌꿀",
+"honey jar"
+],
+[
+"약과",
+"yakgwa"
+],
+[
+"립에센셜",
+"lip balm stick"
+],
+[
+"립모이스춰",
+"lip care"
+],
+[
+"립테라피",
+"vaseline"
+],
+[
+"뉴트로지나립",
+"lip balm"
+],
+[
+"립밤",
+"lip balm"
+],
+[
+"체다슬라이스",
+"cheddar cheese slices"
+],
+[
+"칼슘치즈",
+"processed cheese"
+],
+[
+"고칼슘치즈",
+"cheese slice"
+],
+[
+"짜지않은치즈",
+"cheese slices"
+],
+[
+"호떡",
+"hotteok"
+],
+[
+"떡볶이",
+"tteokbokki"
+],
+[
+"동원참치",
+"canned tuna"
+],
+[
+"사조참치",
+"tuna can"
+],
+[
+"가벼운참치",
+"tuna"
+],
+[
+"그릴후랑크",
+"frankfurter"
+],
+[
+"후랑크핫도그",
+"hot dog sausage"
+],
+[
+"비엔나",
+"vienna sausage"
+],
+[
+"프랑크소시지",
+"sausages"
+],
+[
+"오징어젓",
+"jeotgal"
+],
+[
+"낙지젓",
+"salted octopus"
+],
+[
+"명란젓",
+"myeongnan"
+],
+[
+"오징어젓갈",
+"fermented squid"
+],
+[
+"아쿠아밴드",
+"adhesive bandage"
+],
+[
+"쿨마스크",
+"face mask"
+],
+[
+"KF94",
+"kf94 mask"
+],
+[
+"대일밴드",
+"band aid"
+],
+[
+"멸균밴드",
+"sterile bandage"
+],
+[
+"스파게티",
+"spaghetti"
+],
+[
+"파스타",
+"pasta"
+],
+[
+"중형(36",
+"sanitary pad"
+],
+[
+"좋은느낌",
+"sanitary napkin"
+],
+[
+"쏘피",
+"menstrual pad"
+],
+[
+"페리오",
+"toothpaste tube"
+],
+[
+"치석",
+"toothpaste"
+],
+[
+"2080",
+"toothpaste box"
+],
+[
+"토종닭",
+"korean chicken soup"
+],
+[
+"훈제오리",
+"smoked duck"
+],
+[
+"오리슬라이스",
+"smoked duck slices"
+],
+[
+"샴푸",
+"shampoo bottle"
+],
+[
+"아르간",
+"argan oil shampoo"
+],
+[
+"케라시스",
+"shampoo"
+],
+[
+"고기만두",
+"mandu dumplings"
+],
+[
+"왕교자",
+"gyoza"
+],
+[
+"물만두",
+"boiled dumplings"
+],
+[
+"고향만두",
+"dumplings"
+],
+[
+"물티슈",
+"wet wipes pack"
+],
+[
+"마이비데",
+"wet tissue"
+],
+[
+"캡형",
+"baby wipes"
+],
+[
+"찌개용",
+"tofu block"
+],
+[
+"찌개두부",
+"tofu"
+],
+[
+"부침두부",
+"firm tofu"
+],
+[
+"부침용",
+"tofu slices"
+],
+[
+"청소포",
+"floor wipes mop"
+],
+[
+"물걸레",
+"wet mop"
+],
+[
+"자연퐁",
+"dish soap"
+],
+[
+"프릴",
+"dishwashing liquid"
+],
+[
+"항균트리오",
+"dish detergent"
+],
+[
+"메소드",
+"dish soap bottle"
+],
+[
+"등심",
+"beef sirloin"
+],
+[
+"불고기",
+"bulgogi beef"
+],
+[
+"콘스프",
+"corn soup"
+],
+[
+"크림스프",
+"cream soup"
+],
+[
+"버섯스프",
+"mushroom soup"
+],
+[
+"참이슬",
+"soju bottle"
+],
+[
+"처음처럼",
+"soju"
+],
+[
+"흑모비책",
+"hair dye"
+],
+[
+"거품염색",
+"hair coloring"
+],
+[
+"새치크림",
+"hair dye cream"
+],
+[
+"초코파이",
+"choco pie"
+],
+[
+"몽쉘",
+"chocolate cake snack"
+],
+[
+"오예스",
+"chocolate snack cake"
+],
+[
+"생막걸리",
+"makgeolli"
+],
+[
+"우국생",
+"makgeolli bottle"
+],
+[
+"고추장",
+"gochujang"
+],
+[
+"찰고추장",
+"gochujang paste"
+],
+[
+"섬유유연제",
+"fabric softener"
+],
+[
+"다우니",
+"downy"
+],
+[
+"샤프란",
+"fabric softener bottle"
+],
+[
+"칫솔",
+"toothbrush"
+],
+[
+"미세모",
+"toothbrushes"
+],
+[
+"크로스액션",
+"oral b toothbrush"
+],
+[
+"콩나물",
+"soybean sprouts"
+],
+[
+"전주콩나물",
+"bean sprouts"
+],
+[
+"콩나물국",
+"kongnamul guk"
+],
+[
+"맛소금",
+"seasoned salt"
+],
+[
+"꽃소금",
+"sea salt"
+],
+[
+"구운소금",
+"roasted salt"
+],
+[
+"면도날",
+"razor blades"
+],
+[
+"하이드로5",
+"razor"
+],
+[
+"포기배추김치",
+"kimchi"
+],
+[
+"포기김치",
+"napa cabbage kimchi"
+],
+[
+"양반포기김치",
+"baechu kimchi"
+],
+[
+"왕뚜껑",
+"cup ramen"
+],
+[
+"큰사발면",
+"cup noodle bowl"
+],
+[
+"녹차",
+"green tea bags"
+],
+[
+"17차",
+"tea bags"
+],
+[
+"진간장",
+"soy sauce"
+],
+[
+"양조간장",
+"soy sauce bottle"
+],
+[
+"참기름",
+"sesame oil"
+],
+[
+"고소함가득",
+"sesame oil bottle"
+],
+[
+"리스테린",
+"listerine"
+],
+[
+"가그린",
+"mouthwash"
+],
+[
+"허니버터아몬드",
+"almonds"
+],
+[
+"땅콩",
+"roasted peanuts"
+],
+[
+"델몬트오렌지",
+"orange juice"
+],
+[
+"미닛메이드",
+"orange juice bottle"
+],
+[
+"부탄가스",
+"butane canister"
+],
+[
+"맥스부탄",
+"butane gas"
+],
+[
+"코카콜라",
+"coca-cola bottle"
+],
+[
+"펩시콜라",
+"pepsi bottle"
+],
+[
+"쇠고기죽",
+"juk porridge"
+],
+[
+"전복죽(287",
+"abalone juk"
+],
+[
+"도시락김",
+"gim seaweed snack"
+],
+[
+"올리브김",
+"laver seaweed"
+],
+[
+"키친타월",
+"paper towel roll"
+],
+[
+"안심키친타월",
+"kitchen paper"
+],
+[
+"고무장갑",
+"rubber gloves"
+],
+[
+"마미손",
+"dishwashing gloves"
+],
+[
+"목살",
+"pork neck"
+],
+[
+"삼겹살",
+"samgyeopsal pork belly"
+],
+[
+"그린라이트",
+"sunscreen tube"
+],
+[
+"브라이트닝",
+"sun cream"
+],
+[
+"카레여왕",
+"curry roux"
+],
+[
+"XO",
+"infant formula can"
+],
+[
+"명작",
+"baby formula powder"
+]
+],
+"virtual_note": "가상 상품 중 다른 상품과 사진이 겹치는 것: [상품 id, 검색어]. 겹치지 않는 사진으로 바꿔요.",
+"virtual": [
+[
+"vl_beauty_0091",
+"cleansing oil bottle"
+]
+]
+}

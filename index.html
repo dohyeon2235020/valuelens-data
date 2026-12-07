@@ -3777,7 +3777,7 @@ const virtualCatalogConfig = {
             const labels = (f.months || []).map(realLabel);
             if (labels.length !== hist.length) return null;
             hist[hist.length - 1] = cur;
-            const img = imgs && (imgs[r.item] || imgs[{ food: '기타 가공식품', life: '기타 생활용품', beauty: '기타 화장품' }[cat]]);
+            const img = imgs && ((imgs._byCode || {})[r.code] || imgs[r.item] || imgs[{ food: '기타 가공식품', life: '기타 생활용품', beauty: '기타 화장품' }[cat]]);   // 상품별 사진 우선 (상품마다 다른 사진)
             const tile = realTile(r.name, cat);
             const sellers = r.chains.map(([ch, n, med, mn, mx, sale]) => ({ storeId: chainStoreId(ch), store: STORES[chainStoreId(ch)].name, price: med, shippingFee: 0, delivery: '매장', returnPolicy: 'store',
                 rating: 0, reviews: 0, authentic: true, points: 0, coupon: 0, cardDiscount: 0, promo: '', limited: sale * 2 >= n ? '세일 중' : '', warranty: '',
@@ -3799,10 +3799,13 @@ const virtualCatalogConfig = {
             return p;
         }
         function ingestRemoteReal() {
-            const f = realApiData(), imgsFile = remoteFile('commons_images'), imgs = imgsFile && isEnabled(ghId('commons_images')) ? imgsFile.items : null;
-            const sig = f ? `${f.latest?.uddi}|${f.products.length}|${(f.months || []).join(',')}|${imgs ? Object.keys(imgs).length : 0}` : 'embedded';
+            const f = realApiData(), imgsFile = remoteFile('commons_images'), imgs = imgsFile && isEnabled(ghId('commons_images')) ? Object.assign({}, imgsFile.items, { _byCode: imgsFile.products || {} }) : null;
+            const sig = f ? `${f.latest?.uddi}|${f.products.length}|${(f.months || []).join(',')}|${imgs ? Object.keys(imgs).length + ':' + Object.keys(imgs._byCode).length + ':' + Object.keys(imgsFile.virtual || {}).length : 0}` : 'embedded';
             if (sig === realApiSig) return;
             realApiSig = sig;
+            // 가상 상품 중 사진이 겹치던 것은 GitHub 수집 사진으로 바꿈
+            Object.entries((imgs && imgsFile.virtual) || {}).forEach(([id, ph]) => { const vp = ALL_PRODUCTS.find(x => x.id === id); if (!vp || !ph?.image) return;
+                vp.image = vp._baseImage = ph.image; vp.sourceUrl = ph.sourceUrl || ''; vp.artist = ph.artist || ''; vp.license = ph.license || ''; vp._imageFrom = ''; });
             for (let i = ALL_PRODUCTS.length - 1; i >= 0; i--) if (isReal(ALL_PRODUCTS[i])) { delete PRODUCT_BY_ID[ALL_PRODUCTS[i].id]; ALL_PRODUCTS.splice(i, 1); }
             Object.keys(STORES).filter(id => STORES[id].apiChain).forEach(id => delete STORES[id]);
             let list = REAL_EMBEDDED;

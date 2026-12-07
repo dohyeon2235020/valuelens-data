@@ -3,6 +3,11 @@ name: 데이터 수집
 on:
   schedule:
     - cron: '17 19 * * *'   # 매일 04:17 (한국 시간)
+  push:                     # 상품 사진 규칙을 고치면 사진만 바로 다시 모음
+    branches: [main]
+    paths:
+      - 'collectors/commons.mjs'
+      - 'config/commons-terms.json'
   workflow_dispatch:        # Actions 탭에서 'Run workflow'로 바로 실행
     inputs:
       only:
@@ -34,7 +39,7 @@ jobs:
           ECOS_KEY: ${{ secrets.ECOS_KEY }}
           KOSIS_KEY: ${{ secrets.KOSIS_KEY }}
           KOSIS_PARAMS: ${{ vars.KOSIS_PARAMS }}
-        run: node collect.mjs ${{ github.event.inputs.only }}
+        run: node collect.mjs ${{ github.event_name == 'push' && 'commons_images' || github.event.inputs.only }}
       - name: 결과 저장
         run: |
           git config user.name "valuelens-bot"
