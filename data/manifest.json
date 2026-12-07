@@ -2,7 +2,7 @@
  "app": "ValueLens",
  "kind": "data-manifest",
  "version": 1,
- "generatedAt": "2026-12-07T01:14:01.399Z",
+ "generatedAt": "2026-12-07T19:04:49.701Z",
  "folders": {
   "distribution/db": "유통 · DB",
   "distribution/api": "유통 · API",
@@ -32,7 +32,7 @@
    "file": "data/distribution/db/chamgagyeok-cost.json",
    "note": "실제 가격 하위 25% ÷ 적정 배수 상한",
    "status": "ok",
-   "updatedAt": "2026-12-07T01:14:01.399Z",
+   "updatedAt": "2026-12-07T19:04:49.701Z",
    "count": 60
   },
   {
@@ -107,17 +107,17 @@
   },
   {
    "id": "commons_images",
-   "name": "위키미디어 커먼스 품목 사진",
+   "name": "위키미디어 커먼스 상품 사진",
    "kind": "commerce",
    "type": "api",
    "provider": "Wikimedia Commons (commons.wikimedia.org)",
    "file": "data/commerce/api/commons-images.json",
-   "note": "참가격 상품의 품목별 대표 사진 · 저작자·라이선스 표시",
+   "note": "참가격 상품마다 다른 대표 사진 · 저작자·라이선스 표시",
    "status": "ok",
-   "message": "품목 사진 100개 (새로 0 · 유지 100)",
-   "count": 100,
-   "updatedAt": "2026-12-07T01:14:01.399Z",
-   "checkedAt": "2026-12-07T01:14:01.399Z"
+   "message": "상품 사진 592/592개 · 모두 다른 사진 (새로 592 · 유지 0 · 넓은 검색어로 찾음 16) · 검색 646회",
+   "count": 592,
+   "updatedAt": "2026-12-07T19:04:49.701Z",
+   "checkedAt": "2026-12-07T19:04:49.701Z"
   }
  ]
 }
