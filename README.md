@@ -1,5 +1,8 @@
 # valuelens-data
 
+> **▶ ValueLens 사이트 열기: https://dohyeon2235020.github.io/valuelens-data/**  
+> 저장소 첫 화면(github.com)은 항상 이 README를 보여줘요. 사이트는 위 GitHub Pages 주소에서 열려요 (`index.html`).
+
 ValueLens(밸류렌즈)가 읽는 **유통·커머스 데이터 수집 저장소**예요. GitHub Actions가 매일 API를 불러 결과를 `data/`에 저장하고, GitHub Pages로 공개해요. ValueLens는 서버 없이 이 파일을 읽어요.
 
 - API 키는 저장소 **Secrets**에만 있어요. 사이트와 데이터 파일에는 들어가지 않아요.
