@@ -1821,6 +1821,17 @@ const virtualCatalogConfig = {
                 order.forEach((s, i) => { s.price = Math.max(round(anchor * 0.5), round(base * (1 + k[i]) - (s.shippingFee || 0))); });
             });
         })();
+        // 가상 상품 전용 제품 사진 (Stitch 제작, GitHub images/products/<상품ID>.webp). 사진이 안 열리면 기존 사진으로 대체
+        const STITCH_IMG_BASE = 'https://dohyeon2235020.github.io/valuelens-data/images/products/';
+        const STITCH_RANGES = {"beauty":[[1,19],[22,26],[28,29],[31,67],[69,86],[89,89],[91,95],[97,100]],"digital":[[1,5],[7,40],[42,50],[52,58],[60,76],[78,85],[87,100]],"fashion":[[2,20],[22,37],[39,42],[44,48],[50,60],[62,62],[65,84],[86,100]],"food":[[1,100]],"life":[[1,19],[21,22],[24,67],[69,87],[89,91],[93,100]]};
+        (function applyStitchImages() {
+            allProducts.forEach(p => {
+                const m = /^vl_([a-z]+)_(\d+)$/.exec(p.id || ''); if (!m) return;
+                const n = +m[2]; if (!(STITCH_RANGES[m[1]] || []).some(([a, b]) => n >= a && n <= b)) return;
+                p.fallbackImage = p.image; p.image = p._baseImage = STITCH_IMG_BASE + p.id + '.webp';
+                p._stitch = true; p.sourceUrl = ''; p.artist = ''; p.license = '';
+            });
+        })();
         allProducts.forEach(computeSellers);
         // 상품 품질 투입 지수: 판매가 중 원재료비+공임 비중의 카테고리 내 순위 (0~100)
         CAT_ORDER.forEach(cat => {
@@ -1899,7 +1910,8 @@ const virtualCatalogConfig = {
         // 썸네일을 쓰고, 썸네일이 깨지면 원본 크기 이미지로 다시 불러옵니다 (다른 그림으로 바꾸지 않음).
         function imgHtml(p, size = 'thumb', alt = '') {
             const u = imgUrls(p);
-            return `<img src="${escapeHtml(u[size])}" alt="${escapeHtml(alt)}" loading="lazy" data-orig="${escapeHtml(u.orig)}" onerror="this.onerror=null; this.src=this.dataset.orig">`;
+            const fb = p.fallbackImage && p.fallbackImage !== p.image ? imgUrls({ image: p.fallbackImage })[size] : u.orig;
+            return `<img src="${escapeHtml(u[size])}" alt="${escapeHtml(alt)}" loading="lazy" data-orig="${escapeHtml(fb)}" onerror="this.onerror=null; this.src=this.dataset.orig">`;
         }
         function gaugePos(p, v) {
             const lo = p.fairRange.minVal, hi = p.fairRange.maxVal;
@@ -2145,7 +2157,8 @@ const virtualCatalogConfig = {
             document.getElementById('crumbPath').innerHTML = `<a href="#/c/${p._categoryKey}">${escapeHtml(p.categoryName)}</a> / ${escapeHtml(p.name)}`;
             const u = imgUrls(p);
             const img = document.getElementById('detailImage');
-            img.onerror = function () { this.onerror = null; this.src = u.orig; };
+            const fbu = p.fallbackImage && p.fallbackImage !== p.image ? imgUrls({ image: p.fallbackImage }).mid : u.orig;
+            img.onerror = function () { this.onerror = null; this.src = fbu; };
             img.src = u.mid;
             img.alt = p.name;
             document.getElementById('detailCategory').textContent = p.categoryName;
@@ -3723,7 +3736,7 @@ const virtualCatalogConfig = {
                 delivery: '확인', returnPolicy: 'unknown', rating: 0, reviews: 0, authentic: false, points: 0, coupon: 0, cardDiscount: 0, promo: '', limited: '', warranty: '',
                 mall: o.mallName && o.mallName !== o.mallLabel ? o.mallName : '', link: /^https:\/\//.test(o.link || '') ? o.link : '', itemTitle: o.title, viaApi: true, online: true, collectedAt: d.collectedAt }));
             const img = offers.filter(o => /^https:\/\//.test(o.image || '')).sort((a, b) => b.score - a.score)[0];
-            if (img) { p.image = img.image; p._imageFrom = img.mallName || img.mallLabel; }
+            if (img && !p._stitch) { p.image = img.image; p._imageFrom = img.mallName || img.mallLabel; }
         }
 
         // ── 커머스: 참가격 API(전체 상품) → 실제 가격 상품 ──
@@ -3804,7 +3817,7 @@ const virtualCatalogConfig = {
             if (sig === realApiSig) return;
             realApiSig = sig;
             // 가상 상품 중 사진이 겹치던 것은 GitHub 수집 사진으로 바꿈
-            Object.entries((imgs && imgsFile.virtual) || {}).forEach(([id, ph]) => { const vp = ALL_PRODUCTS.find(x => x.id === id); if (!vp || !ph?.image) return;
+            Object.entries((imgs && imgsFile.virtual) || {}).forEach(([id, ph]) => { const vp = ALL_PRODUCTS.find(x => x.id === id); if (!vp || !ph?.image || vp._stitch) return;
                 vp.image = vp._baseImage = ph.image; vp.sourceUrl = ph.sourceUrl || ''; vp.artist = ph.artist || ''; vp.license = ph.license || ''; vp._imageFrom = ''; });
             for (let i = ALL_PRODUCTS.length - 1; i >= 0; i--) if (isReal(ALL_PRODUCTS[i])) { delete PRODUCT_BY_ID[ALL_PRODUCTS[i].id]; ALL_PRODUCTS.splice(i, 1); }
             Object.keys(STORES).filter(id => STORES[id].apiChain).forEach(id => delete STORES[id]);
