@@ -139,7 +139,7 @@
 ],
 [
 "라떼",
-"caffe latte bottle"
+"iced latte"
 ],
 [
 "커피믹스",
@@ -207,7 +207,7 @@
 ],
 [
 "게토레이",
-"sports drink bottle"
+"sports drink"
 ],
 [
 "파워에이드",
@@ -243,7 +243,7 @@
 ],
 [
 "컨디션",
-"hangover drink"
+"herbal tonic drink"
 ],
 [
 "깨수깡",
@@ -263,7 +263,7 @@
 ],
 [
 "우동",
-"udon"
+"udon noodles"
 ],
 [
 "물냉면",
@@ -395,7 +395,7 @@
 ],
 [
 "밀가루",
-"flour"
+"flour bag"
 ],
 [
 "컵반",
@@ -467,7 +467,7 @@
 ],
 [
 "크린랩(",
-"plastic wrap"
+"plastic wrap food"
 ],
 [
 "지퍼백",
@@ -539,7 +539,7 @@
 ],
 [
 "파스퇴르우유",
-"milk"
+"milk glass"
 ],
 [
 "소화가잘되는",
@@ -567,7 +567,7 @@
 ],
 [
 "단무지",
-"danmuji pickled radish"
+"takuan pickled radish"
 ],
 [
 "김밥용",
@@ -707,7 +707,7 @@
 ],
 [
 "크림빵",
-"cream bun"
+"cream bun bread"
 ],
 [
 "단팥빵",
@@ -739,7 +739,7 @@
 ],
 [
 "스팸",
-"spam can"
+"spam luncheon meat"
 ],
 [
 "베이컨",
@@ -967,7 +967,7 @@
 ],
 [
 "삼다수",
-"mineral water bottle"
+"mineral water"
 ],
 [
 "트리트먼트",
@@ -995,7 +995,7 @@
 ],
 [
 "바디워시",
-"body wash"
+"shower gel"
 ],
 [
 "바디밀크",
@@ -1031,7 +1031,7 @@
 ],
 [
 "선세럼",
-"sunscreen bottle"
+"sunscreen"
 ],
 [
 "베드타임",
@@ -1095,7 +1095,7 @@
 ],
 [
 "패드",
-"pet pee pad"
+"puppy training pad"
 ],
 [
 "DOG",
@@ -1155,7 +1155,7 @@
 ],
 [
 "립모이스춰",
-"lip care"
+"lip balm"
 ],
 [
 "립테라피",
@@ -1207,7 +1207,7 @@
 ],
 [
 "그릴후랑크",
-"frankfurter"
+"frankfurter sausage"
 ],
 [
 "후랑크핫도그",
@@ -1359,11 +1359,11 @@
 ],
 [
 "청소포",
-"floor wipes mop"
+"floor mop"
 ],
 [
 "물걸레",
-"wet mop"
+"floor mop cleaning"
 ],
 [
 "자연퐁",
@@ -1654,7 +1654,7 @@
 "virtual": [
 [
 "vl_beauty_0091",
-"cleansing oil bottle"
+"cleansing oil"
 ]
 ]
 }

@@ -14,7 +14,18 @@ export const meta = { id: 'commons_images', name: '위키미디어 커먼스 상
 const UA = { 'User-Agent': 'ValueLens-data/1.0 (https://github.com/dohyeon2235020/valuelens-data; student project)' };
 const API = 'https://commons.wikimedia.org/w/api.php';
 const FREE = /^(CC0|Public domain|PD|CC BY(-SA)? ?[0-9.]+|CC BY(-SA)?$|Attribution|GFDL)/i;
-const SKIP_TITLE = /\b(logo|map|diagram|chart|icon|flag|coat of arms|signature|screenshot|poster|stamp|banknote|plan|svg)s?\b/i;
+// 사진 고르기: 제목에 검색어의 핵심 낱말이 있어야 하고, 광고·지도·박물관·사람·옛날 자료 같은 사진은 뺌
+const STOP = new Set(['bottle','bottles','bag','bags','pack','box','can','cans','tube','korean','jar','sack','block','roll','rolls','carton','glass','of','and','the','a','cup','cups','bowl','stick','sticks','paste','powder','slices','slice','products','product','drink','spray','plain','red','green','white','brown','dark','raw','fresh']);
+const BAD = /\b(advert\w*|ads?|billboard|museum|recall(ed)?|menstrua\w*|blood|feces|urine|nude|naked|corpse|dead|shrine|monuments?|monumento|rue|street|junction|aerial|mustang|radio|wall|painting|yale|mosaic|panel|tanker|mill|moulin|altstadt|skyline|thani|church|temple|station|vauxhall|portrait|appendage|terracotta|aryballos|antique|ancient|roman|vintage|historic\w*|test(s|ing)?|project|protest|demonstration|soldiers?|military|war|logo|map|diagram|chart|icon|flag|coat of arms|signature|screenshot|poster|stamps?|banknote|plan|svg|book|cover|magazine|newspaper|label|packaging design|factory|manufacturing|machine|truck|ship|boat|aircraft|train|car|building|house|village|city|town|bridge|river|mountain|beach|statue|grave|tomb|people|man|woman|girl|boy|children|player|team|band|concert|holding|trademark|specimen|cyclist|stage)\b/i;
+const OLDYEAR = /\b1[0-9]{3}s?\b(?!\s?(ml|g|kg|l)\b)/i;
+function good(title, term) {
+    const t = title.replace(/\.(jpe?g|png|webp)$/i, '').replace(/[_()\-,.]/g, ' ');
+    if (BAD.test(t) || OLDYEAR.test(t)) return false;
+    const core = term.toLowerCase().split(/\s+/).filter(w => w.length > 2 && !STOP.has(w));
+    if (!core.length) return true;
+    const tl = t.toLowerCase();
+    return core.some(w => tl.includes(w.replace(/s$/, '')));
+}
 const CAT_POOL = { food: ['packaged food grocery', 'korean food ingredients', 'supermarket food products'], life: ['household products', 'cleaning supplies'], beauty: ['cosmetics products', 'personal care products'] };
 const strip = s => String(s || '').replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#039;/g, "'").replace(/\s+/g, ' ').trim();
 const nk = s => String(s).replace(/\s+/g, '');
@@ -25,7 +36,6 @@ function toPhoto(p, term) {
     if (!/image\/(jpeg|png|webp)/.test(ii.mime || '') || !FREE.test(lic) || /NC|ND/.test(lic)) return null;
     if ((ii.width || 0) < 400 || (ii.height || 0) < 300) return null;
     const title = p.title.replace(/^File:/, '');
-    if (SKIP_TITLE.test(title)) return null;
     return { image: ii.thumburl || ii.url, sourceUrl: ii.descriptionurl, title, artist: strip(md.Artist?.value).slice(0, 120) || '작자 미상', license: lic, term };
 }
 async function query(params) {
@@ -40,12 +50,16 @@ async function pool(term) {
     if (poolCache[term]) return poolCache[term];
     const out = [], seen = new Set();
     for (const s of [`intitle:"${term}" filetype:bitmap`, `${term} filetype:bitmap`]) {
-        try { const pages = await query({ generator: 'search', gsrsearch: s, gsrnamespace: '6', gsrlimit: '40' }); calls++;
-            for (const p of pages) { const ph = toPhoto(p, term); if (ph && !seen.has(ph.title)) { seen.add(ph.title); out.push(ph); } } }
+        try { const pages = await query({ generator: 'search', gsrsearch: s, gsrnamespace: '6', gsrlimit: '50' }); calls++;
+            for (const p of pages) { const ph = toPhoto(p, term); if (ph && !seen.has(ph.title) && good(ph.title, term)) { seen.add(ph.title); out.push(ph); } } }
         catch (e) { /* 다음 검색으로 */ }
         await sleep(process.env.FAST ? 0 : 250);
         if (out.length >= 25) break;
     }
+    // 핵심 낱말이 더 많이 든 사진 먼저
+    const core = term.toLowerCase().split(/\s+/).filter(w => w.length > 2 && !STOP.has(w));
+    const score = t => core.filter(w => t.toLowerCase().includes(w.replace(/s$/, ''))).length;
+    out.sort((a, b) => score(b.title) - score(a.title));
     return (poolCache[term] = out);
 }
 async function pinned(file, term) {
@@ -72,7 +86,7 @@ export async function run() {
     // 1) 이전에 정한 사진 유지 (검색어가 같고 다른 상품과 겹치지 않을 때)
     for (const p of list) {
         const old = prev.products?.[p.code];
-        if (old && old.term === p.term && !used.has(old.title)) { products[p.code] = old; used.add(old.title); kept++; }
+        if (old && old.term === p.term && !used.has(old.title) && (good(old.title, p.term) || old.title === itemCfg[p.item]?.file)) { products[p.code] = old; used.add(old.title); kept++; }
     }
     // 2) 품목 고정 사진은 그 품목 첫 상품에
     for (const p of list) {
@@ -99,7 +113,7 @@ export async function run() {
     const virtual = {};
     for (const [id, term] of readJSON('config/commons-terms.json').virtual || []) {
         const old = prev.virtual?.[id];
-        const pick = old && old.term === term && !used.has(old.title) ? old : (await pool(term)).find(ph => !used.has(ph.title));
+        const pick = old && old.term === term && !used.has(old.title) && good(old.title, term) ? old : (await pool(term)).find(ph => !used.has(ph.title));
         if (pick) { virtual[id] = { ...pick, term }; used.add(pick.title); }
     }
     // 품목 대표 사진 (예전 사이트 호환): 그 품목 첫 상품의 사진
