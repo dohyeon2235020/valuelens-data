@@ -46,7 +46,7 @@ async function query(params) {
 // 검색어 하나로 쓸 수 있는 사진 목록 (제목에 검색어가 든 사진 먼저, 그다음 일반 검색)
 const poolCache = {};
 let calls = 0;
-async function pool(term) {
+async function pool(term, need = 25) {
     if (poolCache[term]) return poolCache[term];
     const out = [], seen = new Set();
     for (const s of [`intitle:"${term}" filetype:bitmap`, `${term} filetype:bitmap`]) {
@@ -54,7 +54,7 @@ async function pool(term) {
             for (const p of pages) { const ph = toPhoto(p, term); if (ph && !seen.has(ph.title) && good(ph.title, term)) { seen.add(ph.title); out.push(ph); } } }
         catch (e) { /* 다음 검색으로 */ }
         await sleep(process.env.FAST ? 0 : 250);
-        if (out.length >= 25) break;
+        if (out.length >= need) break;
     }
     // 핵심 낱말이 더 많이 든 사진 먼저
     const core = term.toLowerCase().split(/\s+/).filter(w => w.length > 2 && !STOP.has(w));
@@ -81,6 +81,7 @@ export async function run() {
     // 상품별 검색어: 상품명 낱말 → 품목 검색어
     list.forEach(p => { const n = nk(p.name); const hit = terms.find(([k]) => n.includes(k)); p.term = hit ? hit[1] : (itemCfg[p.item]?.commons || CAT_POOL[p.cat][0]); });
 
+    const need = {}; list.forEach(p => { need[p.term] = (need[p.term] || 0) + 1; });
     const used = new Set(), products = {};
     let kept = 0, found = 0, broad = 0;
     // 1) 이전에 정한 사진 유지 (검색어가 같고 다른 상품과 겹치지 않을 때)
@@ -102,7 +103,7 @@ export async function run() {
         const tries = [p.term, itemCfg[p.item]?.commons, ...CAT_POOL[p.cat]].filter((t, i, a) => t && a.indexOf(t) === i);
         let pick = null;
         for (const [i, t] of tries.entries()) {
-            pick = (await pool(t)).find(ph => !used.has(ph.title));
+            pick = (await pool(t, (need[t] || 1) + 4)).find(ph => !used.has(ph.title));
             if (pick) { if (i > 0) broad++; break; }
         }
         if (pick) { products[p.code] = { ...pick, term: p.term }; used.add(pick.title); found++; }
