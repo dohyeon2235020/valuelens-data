@@ -511,6 +511,36 @@
         .plain .best { font-size: 12.5px; color: var(--ink-3); margin-top: 6px; }
         .buy .buy-trend b { font-size: 15px; }
         .buy .others .lbl-row { font-size: 12px; color: var(--ink-3); }
+        .guide .g-lead { font-size: 15px; color: var(--ink); margin: 4px 0 16px; }
+        .g-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+        .g-steps > div { background: var(--page); border-radius: 12px; padding: 16px; }
+        .g-steps b { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--ink); color: #fff; font-size: 14px; }
+        .g-steps h3 { margin: 10px 0 4px; font-size: 16px; }
+        .g-steps p { margin: 0; font-size: 13.5px; line-height: 1.55; }
+        .g-example { border: 1px solid var(--rule); border-radius: 12px; padding: 16px 18px; margin: 14px 0 4px; }
+        .g-ex-head { display: flex; align-items: center; gap: 8px; margin-bottom: 28px; font-size: 14px; }
+        .g-ex-head span { background: var(--ink); color: #fff; border-radius: 6px; padding: 2px 8px; font-size: 12px; font-weight: 700; }
+        .g-ex-head a { margin-left: auto; font-size: 13px; color: var(--ink-2); }
+        .g-gauge { position: relative; height: 12px; background: var(--page); border-radius: 6px; }
+        .g-range { position: absolute; top: 0; bottom: 0; background: #cfe9df; border-left: 2px solid #1f8a5b; border-right: 2px solid #1f8a5b; }
+        .g-pin { position: absolute; top: -5px; width: 4px; height: 22px; margin-left: -2px; background: var(--ink); border-radius: 2px; }
+        .g-pin em { position: absolute; bottom: 26px; left: 50%; transform: translateX(-50%); white-space: nowrap; font-style: normal; font-size: 12px; font-weight: 700; background: var(--ink); color: #fff; padding: 2px 7px; border-radius: 6px; }
+        .g-gauge-lbl { display: flex; justify-content: space-between; gap: 8px; font-size: 12.5px; color: var(--ink-3); margin-top: 8px; }
+        .g-gauge-lbl .g-ok { color: #1f8a5b; font-weight: 700; }
+        .g-example p { margin: 10px 0 0; }
+        .g-sub { font-size: 16px; margin: 22px 0 10px; }
+        .g-stages { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+        .g-stages > div { background: var(--t); border-top: 5px solid var(--c); border-radius: 8px; padding: 10px; }
+        .g-stages b { display: block; font-size: 14px; color: var(--c); filter: brightness(.8); }
+        .g-stages span { font-size: 12.5px; color: var(--ink-2); }
+        .g-faq { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        .g-faq > div { background: var(--page); border-radius: 10px; padding: 12px 14px; }
+        .g-faq b { font-size: 14px; }
+        .g-faq p { margin: 4px 0 0; font-size: 13px; line-height: 1.55; }
+        .g-more { margin-top: 18px; border-top: 1px solid var(--rule); padding-top: 12px; }
+        .g-more summary { cursor: pointer; font-weight: 700; font-size: 14px; color: var(--ink-2); }
+        .g-note { margin-top: 14px; font-size: 12.5px !important; color: var(--ink-3) !important; }
+        @media (max-width: 720px) { .g-steps, .g-faq { grid-template-columns: 1fr; } .g-steps > div { display: grid; grid-template-columns: 26px 1fr; column-gap: 10px; padding: 12px 14px; } .g-steps h3 { margin: 2px 0 2px; } .g-steps p { grid-column: 2; } .g-stages { grid-template-columns: 1fr 1fr; } }
         .guide-flow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 12px 0 4px; font-size: 13px; }
         .guide-flow span { background: var(--page); border-radius: 8px; padding: 5px 10px; }
         .guide-flow b { display: inline-grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; background: var(--ink); color: #fff; font-size: 11px; margin-right: 4px; }
@@ -946,8 +976,36 @@
         <div class="box wide guide">
             <button class="close" type="button" onclick="closeModal('guideModal')">닫기</button>
             <h2 id="guideTitle">ValueLens는 이렇게 판정해요</h2>
-            <p>데이터 기준일 <b>2026.10.31</b> · 이 시연 버전의 원가·가격·판매처 데이터는 모두 가상 데이터예요. <button type="button" class="linkish" onclick="closeModal('guideModal'); openModal('linkedDBModal')">연동 공공 DB 목록 보기</button></p>
-            <div class="guide-flow"><span><b>1</b> 공공 DB에서 원가 수집</span><i>→</i><span><b>2</b> 카테고리 적정 배수로 적정가 계산</span><i>→</i><span><b>3</b> 판매가·원가 반영 추이로 판정</span><i>→</i><span><b>4</b> 원하면 판매처로 연결</span></div>
+            <p class="g-lead">"이 가격, 믿고 사도 될까?"를 <b>원가</b>로 알려드려요. 아래 세 가지만 알면 충분해요.</p>
+            <div class="g-steps">
+                <div><b>1</b><h3>원가를 알아봐요</h3><p>공공 데이터로 이 상품을 만드는 데 드는 돈(재료·인건비·포장·배송)을 계산해요.</p></div>
+                <div><b>2</b><h3>적당한 가격 범위를 정해요</h3><p>원가에 그 분야에서 보통 붙는 마진을 더해 "이 정도면 적당해요" 범위를 만들어요.</p></div>
+                <div><b>3</b><h3>지금 가격과 비교해요</h3><p>지금 가격이 범위 안이면 적당, 아래면 싼 편, 위면 비싼 편이에요.</p></div>
+            </div>
+            <div class="g-example">
+                <div class="g-ex-head"><span>예시</span><b>저당 바닐라 시럽</b><a href="#/p/vl_food_0012" onclick="closeModal('guideModal')">상품 보기</a></div>
+                <div class="g-gauge"><i class="g-range" style="left:26.5%;width:39.8%"></i><i class="g-pin" style="left:36.1%"><em>지금 8,500원</em></i></div>
+                <div class="g-gauge-lbl"><span>원가 5,500원</span><span class="g-ok">적당한 가격 범위 7,700 ~ 11,000원</span></div>
+                <p>지금 가격 8,500원이 초록색 범위 안에 있어서 <b>"적당한 가격"</b>이에요. 상품 화면의 막대도 똑같이 읽으면 돼요.</p>
+            </div>
+            <h3 class="g-sub">판정은 5단계로 보여줘요</h3>
+            <div class="g-stages">
+                <div style="--c:#1d5fb4;--t:#e3edf9"><b>아주 싼 편</b><span>적당한 가격보다 훨씬 싸요</span></div>
+                <div style="--c:#5b95dc;--t:#eef4fc"><b>싼 편</b><span>적당한 가격보다 조금 싸요</span></div>
+                <div style="--c:#8f8d86;--t:#f1f1ee"><b>적당한 가격</b><span>원가에 비해 알맞아요</span></div>
+                <div style="--c:#e5783c;--t:#fdf0e8"><b>조금 비싼 편</b><span>적당한 가격보다 조금 비싸요</span></div>
+                <div style="--c:#b3301e;--t:#fbe7e4"><b>비싼 편</b><span>적당한 가격보다 훨씬 비싸요</span></div>
+            </div>
+            <h3 class="g-sub">자주 묻는 질문</h3>
+            <div class="g-faq">
+                <div><b>'비싼 편'이면 사지 말아야 하나요?</b><p>아니에요. 브랜드·디자인처럼 원가로 잴 수 없는 가치도 있어요. 판정은 참고용 신호로만 봐 주세요.</p></div>
+                <div><b>'원가가 오른 만큼만 올랐나'는 뭔가요?</b><p>최근 6개월 동안 원가와 판매가가 얼마나 올랐는지 비교해요. 판매가가 원가보다 더 올랐다면 한 번 더 따져볼 만해요.</p></div>
+                <div><b>판매처 순서는 광고인가요?</b><p>아니에요. ValueLens는 직접 팔지 않고, 가격·평점·배송·혜택 점수로만 순서를 정해요.</p></div>
+                <div><b>원가는 정확한가요?</b><p>공공 데이터로 계산한 추정치예요. 상품마다 '원가 추정 신뢰도(높음·보통·낮음)'를 함께 보여드려요.</p></div>
+            </div>
+            <details class="g-more">
+                <summary>자세한 계산 방법 [전체 보기]</summary>
+                <div class="guide-flow"><span><b>1</b> 공공 DB에서 원가 수집</span><i>→</i><span><b>2</b> 카테고리 적정 배수로 적정가 계산</span><i>→</i><span><b>3</b> 판매가·원가 반영 추이로 판정</span><i>→</i><span><b>4</b> 원하면 판매처로 연결</span></div>
             <ol class="guide-steps">
                 <li><b>원가 계산</b><span>원가(Base Cost) = 원재료비 + 공임·노임 + 포장·물류비. 원재료비는 aT KAMIS·관세청·식약처 시세, 공임은 고용정보원 표준 노임 단가를 기준으로 추정해요.</span></li>
                 <li><b>적정가 구간 (카테고리별)</b><span>적정가 = 원가 × 카테고리 적정 배수. 식품 1.4~2.0 · 생활/가구 1.6~2.4 · 디지털/가전 1.8~2.8 · 패션/잡화 2.2~3.5 · 뷰티 2.5~4.0배. 공공 데이터로 잡기 어려운 연구개발·디자인·브랜드 비용이 큰 카테고리일수록 배수를 높게 잡았어요(시연용 가정).</span></li>
@@ -961,6 +1019,8 @@
                 <li><b>판매처 순서와 중립성</b><span>ValueLens는 상품을 직접 팔지 않아요. 판매처 순서는 위 추천 점수로만 정하고, 판매처의 광고비·수수료는 반영하지 않아요.</span></li>
                 <li><b>판정의 한계</b><span>모든 판정은 공공 원가 데이터로 계산한 추정치예요. 브랜드·디자인 가치나 판매처 사정까지는 담지 못해요.</span></li>
             </ol>
+            </details>
+            <p class="g-note">데이터 기준일 <b>2026.10.31</b> · 이 시연 버전의 원가·가격·판매처 데이터는 가상 데이터예요. <button type="button" class="linkish" onclick="closeModal('guideModal'); openModal('linkedDBModal')">연동 공공 DB 목록 보기</button></p>
         </div>
     </div>
 
