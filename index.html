@@ -2314,7 +2314,7 @@ const virtualCatalogConfig = {
                     <td>${stageBadgeHtml(s.valueStage)}</td>
                     <td class="r num"><b>${s.rec.total}</b><div class="sub">${term('신뢰', '신뢰 점수')} ${s.trust.total}</div></td>
                     <td style="min-width:170px">${badges.map(advTag).join('') || '<span class="sub">이 기준의 장점 없음</span>'}
-                        <div><button type="button" class="linkish" aria-expanded="${open}" onclick="toggleSellerDetail(${i})">${open ? '장점 접기' : '장점 전체 보기'}</button></div></td>
+                        <div><button type="button" class="linkish" aria-expanded="${open}" onclick="toggleSellerDetail(${i})">${open ? '장점 접기' : '[전체 보기]'}</button></div></td>
                     <td class="r"><button type="button" class="go" data-store-href="${storeHref(s, p)}">판매처에서 보기</button></td>
                 </tr>`;
                 if (!open) return main;
