@@ -2,7 +2,7 @@
  "app": "ValueLens",
  "kind": "data-manifest",
  "version": 1,
- "generatedAt": "2026-12-08T06:27:22.001Z",
+ "generatedAt": "2026-12-09T04:07:20.542Z",
  "folders": {
   "distribution/db": "유통 · DB",
   "distribution/api": "유통 · API",
@@ -32,7 +32,7 @@
    "file": "data/distribution/db/chamgagyeok-cost.json",
    "note": "실제 가격 하위 25% ÷ 적정 배수 상한",
    "status": "ok",
-   "updatedAt": "2026-12-08T06:27:22.001Z",
+   "updatedAt": "2026-12-09T04:07:20.542Z",
    "count": 60
   },
   {
@@ -46,8 +46,8 @@
    "status": "ok",
    "message": "품목 6개 · 2026-06~2026-12",
    "count": 6,
-   "updatedAt": "2026-12-08T06:27:22.001Z",
-   "checkedAt": "2026-12-08T06:27:22.001Z"
+   "updatedAt": "2026-12-09T04:07:20.542Z",
+   "checkedAt": "2026-12-09T04:07:20.542Z"
   },
   {
    "id": "customs",
@@ -60,8 +60,8 @@
    "status": "ok",
    "message": "HS 코드 34개",
    "count": 34,
-   "updatedAt": "2026-12-08T06:27:22.001Z",
-   "checkedAt": "2026-12-08T06:27:22.001Z"
+   "updatedAt": "2026-12-09T04:07:20.542Z",
+   "checkedAt": "2026-12-09T04:07:20.542Z"
   },
   {
    "id": "ecos",
@@ -74,8 +74,8 @@
    "status": "ok",
    "message": "지수 6개",
    "count": 6,
-   "updatedAt": "2026-12-08T06:27:22.001Z",
-   "checkedAt": "2026-12-08T06:27:22.001Z"
+   "updatedAt": "2026-12-09T04:07:20.542Z",
+   "checkedAt": "2026-12-09T04:07:20.542Z"
   },
   {
    "id": "kosis",
@@ -88,8 +88,8 @@
    "status": "ok",
    "message": "2026-03~2026-09 임금 7개월 (항목 상용정액급여, 산업분류 C.제조업(10~34), 규모별 전규모(1인이상))",
    "count": 7,
-   "updatedAt": "2026-12-08T06:27:22.001Z",
-   "checkedAt": "2026-12-08T06:27:22.001Z"
+   "updatedAt": "2026-12-09T04:07:20.542Z",
+   "checkedAt": "2026-12-09T04:07:20.542Z"
   },
   {
    "id": "chamgagyeok_api",
@@ -100,10 +100,10 @@
    "file": "data/commerce/api/chamgagyeok.json",
    "note": "전국 마트·슈퍼·백화점·편의점 생필품 실제 판매가격",
    "status": "ok",
-   "message": "상품 592개 · 판매처 체인 11곳 · 2026-11-20 자료",
+   "message": "상품 592개 · 판매처 체인 11곳 · 2026-11-20 자료 (변경 없음)",
    "count": 592,
-   "updatedAt": "2026-12-08T06:27:22.001Z",
-   "checkedAt": "2026-12-08T06:27:22.001Z"
+   "updatedAt": "2026-12-09T04:07:20.542Z",
+   "checkedAt": "2026-12-09T04:07:20.542Z"
   },
   {
    "id": "commons_images",
@@ -114,10 +114,10 @@
    "file": "data/commerce/api/commons-images.json",
    "note": "참가격 상품마다 다른 대표 사진 · 저작자·라이선스 표시",
    "status": "ok",
-   "message": "상품 사진 592/592개 · 모두 다른 사진 (새로 13 · 유지 579 · 넓은 검색어로 찾음 12) · 검색 42회",
+   "message": "상품 사진 592/592개 · 모두 다른 사진 (새로 12 · 유지 580 · 넓은 검색어로 찾음 12) · 검색 41회",
    "count": 592,
-   "updatedAt": "2026-12-08T06:27:22.001Z",
-   "checkedAt": "2026-12-08T06:27:22.001Z"
+   "updatedAt": "2026-12-09T04:07:20.542Z",
+   "checkedAt": "2026-12-09T04:07:20.542Z"
   }
  ]
 }

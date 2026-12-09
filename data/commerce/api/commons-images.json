@@ -6,7 +6,7 @@
   "type": "api",
   "provider": "Wikimedia Commons (commons.wikimedia.org)"
  },
- "collectedAt": "2026-12-08T06:27:22.001Z",
+ "collectedAt": "2026-12-09T04:07:20.542Z",
  "products": {
   "CG1PBKHVI": {
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Various_types_of_noodles-_Spaghetti%2C_somen%2C_udon%2C_fedelini%2C_soba.jpg/960px-Various_types_of_noodles-_Spaghetti%2C_somen%2C_udon%2C_fedelini%2C_soba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4640,6 +4640,14 @@
    "license": "CC BY-SA 3.0",
    "term": "scallions"
   },
+  "CG07NER35": {
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Bigfin_reef_squid_%2811760%29.jpg/960px-Bigfin_reef_squid_%2811760%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bigfin_reef_squid_(11760).jpg",
+   "title": "Bigfin reef squid (11760).jpg",
+   "artist": "Rhododendrites",
+   "license": "CC BY-SA 4.0",
+   "term": "squid"
+  },
   "CG16K1ZGF": {
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HK_SYP_%E8%A5%BF%E7%92%B0_Sai_Ying_Pun_%E6%98%8E%E6%98%9F%E6%B5%B7%E9%AE%AE%E9%85%92%E5%AE%B6_Star_Seafood_Restaurant_%E6%99%9A%E9%A4%90_diner_food_%E9%9D%9A%E4%BB%94_%E7%99%BD%E9%A3%AF%E4%B8%80%E7%A2%97_white_cooked_rice_July_2023_Px3.jpg/960px-HK_SYP_%E8%A5%BF%E7%92%B0_Sai_Ying_Pun_%E6%98%8E%E6%98%9F%E6%B5%B7%E9%AE%AE%E9%85%92%E5%AE%B6_Star_Seafood_Restaurant_%E6%99%9A%E9%A4%90_diner_food_%E9%9D%9A%E4%BB%94_%E7%99%BD%E9%A3%AF%E4%B8%80%E7%A2%97_white_cooked_rice_July_2023_Px3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_SYP_%E8%A5%BF%E7%92%B0_Sai_Ying_Pun_%E6%98%8E%E6%98%9F%E6%B5%B7%E9%AE%AE%E9%85%92%E5%AE%B6_Star_Seafood_Restaurant_%E6%99%9A%E9%A4%90_diner_food_%E9%9D%9A%E4%BB%94_%E7%99%BD%E9%A3%AF%E4%B8%80%E7%A2%97_white_cooked_rice_July_2023_Px3.jpg",
@@ -4665,9 +4673,9 @@
    "term": "odeng soup"
   },
   "CG1PGJGR0": {
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Air_Wick_automatic_air_freshener-5059.jpg/960px-Air_Wick_automatic_air_freshener-5059.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Wick_automatic_air_freshener-5059.jpg",
-   "title": "Air Wick automatic air freshener-5059.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Air_Wick_automatic_air_freshener-5055.jpg/960px-Air_Wick_automatic_air_freshener-5055.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Wick_automatic_air_freshener-5055.jpg",
+   "title": "Air Wick automatic air freshener-5055.jpg",
    "artist": "Raimond Spekking",
    "license": "CC BY-SA 4.0",
    "term": "dehumidifier box"
@@ -4697,10 +4705,10 @@
    "term": "rice porridge baby"
   },
   "CG1553TZF": {
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Air_Wick_automatic_air_freshener-5055.jpg/960px-Air_Wick_automatic_air_freshener-5055.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Wick_automatic_air_freshener-5055.jpg",
-   "title": "Air Wick automatic air freshener-5055.jpg",
-   "artist": "Raimond Spekking",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Product_labeling_on_a_can_of_air_freshener.jpg/960px-Product_labeling_on_a_can_of_air_freshener.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Product_labeling_on_a_can_of_air_freshener.jpg",
+   "title": "Product labeling on a can of air freshener.jpg",
+   "artist": "IIVQ / Tijmen Stam",
    "license": "CC BY-SA 4.0",
    "term": "moisture absorber"
   },
@@ -4735,14 +4743,6 @@
    "artist": "chrismetcalfTV",
    "license": "CC BY 2.0",
    "term": "puppy training pad"
-  },
-  "CG07NER35": {
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Bigfin_reef_squid_%2811760%29.jpg/960px-Bigfin_reef_squid_%2811760%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bigfin_reef_squid_(11760).jpg",
-   "title": "Bigfin reef squid (11760).jpg",
-   "artist": "Rhododendrites",
-   "license": "CC BY-SA 4.0",
-   "term": "squid"
   }
  },
  "items": {
