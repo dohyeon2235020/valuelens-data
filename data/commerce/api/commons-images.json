@@ -6,7 +6,7 @@
   "type": "api",
   "provider": "Wikimedia Commons (commons.wikimedia.org)"
  },
- "collectedAt": "2026-12-09T04:07:20.542Z",
+ "collectedAt": "2026-12-10T08:19:07.868Z",
  "products": {
   "CG1PBKHVI": {
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Various_types_of_noodles-_Spaghetti%2C_somen%2C_udon%2C_fedelini%2C_soba.jpg/960px-Various_types_of_noodles-_Spaghetti%2C_somen%2C_udon%2C_fedelini%2C_soba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4705,10 +4705,10 @@
    "term": "rice porridge baby"
   },
   "CG1553TZF": {
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Product_labeling_on_a_can_of_air_freshener.jpg/960px-Product_labeling_on_a_can_of_air_freshener.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Product_labeling_on_a_can_of_air_freshener.jpg",
-   "title": "Product labeling on a can of air freshener.jpg",
-   "artist": "IIVQ / Tijmen Stam",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Air_Wick_automatic_air_freshener-5059.jpg/960px-Air_Wick_automatic_air_freshener-5059.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Wick_automatic_air_freshener-5059.jpg",
+   "title": "Air Wick automatic air freshener-5059.jpg",
+   "artist": "Raimond Spekking",
    "license": "CC BY-SA 4.0",
    "term": "moisture absorber"
   },
