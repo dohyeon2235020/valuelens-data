@@ -6,7 +6,7 @@
   "type": "api",
   "provider": "Wikimedia Commons (commons.wikimedia.org)"
  },
- "collectedAt": "2026-12-14T08:36:39.830Z",
+ "collectedAt": "2026-12-15T14:41:29.871Z",
  "products": {
   "CG1PBKHVI": {
    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Various_types_of_noodles-_Spaghetti%2C_somen%2C_udon%2C_fedelini%2C_soba.jpg/960px-Various_types_of_noodles-_Spaghetti%2C_somen%2C_udon%2C_fedelini%2C_soba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4657,11 +4657,11 @@
    "term": "jeyuk deopbap"
   },
   "CG0MR56PF": {
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Drink_%22Favorite_Cola%22.jpg/960px-Drink_%22Favorite_Cola%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drink_%22Favorite_Cola%22.jpg",
-   "title": "Drink \"Favorite Cola\".jpg",
-   "artist": "Будущее Прекрасно",
-   "license": "CC0",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Hmart_-_Fresh_ingredients_for_Korean_food.png/960px-Hmart_-_Fresh_ingredients_for_Korean_food.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hmart_-_Fresh_ingredients_for_Korean_food.png",
+   "title": "Hmart - Fresh ingredients for Korean food.png",
+   "artist": "Curlyrnd",
+   "license": "CC BY-SA 4.0",
    "term": "coca-cola bottle"
   },
   "CG1HQINTA": {
@@ -4697,11 +4697,11 @@
    "term": "puppy training pad"
   },
   "CG1K1M15C": {
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Grocery_shop_interior_with_packaged_dry_goods_Khulna.jpg/960px-Grocery_shop_interior_with_packaged_dry_goods_Khulna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grocery_shop_interior_with_packaged_dry_goods_Khulna.jpg",
-   "title": "Grocery shop interior with packaged dry goods Khulna.jpg",
-   "artist": "TanvirSdq",
-   "license": "CC BY-SA 4.0",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Korean_food-Bibim_ssambap_ingredient-01.jpg/960px-Korean_food-Bibim_ssambap_ingredient-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_food-Bibim_ssambap_ingredient-01.jpg",
+   "title": "Korean food-Bibim ssambap ingredient-01.jpg",
+   "artist": "by Jinho Jung from South Korea",
+   "license": "CC BY-SA 3.0",
    "term": "rice porridge baby"
   },
   "CG1553TZF": {
@@ -5315,11 +5315,11 @@
    "term": "yogurt cups"
   },
   "콜라": {
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Drink_%22Favorite_Cola%22.jpg/960px-Drink_%22Favorite_Cola%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drink_%22Favorite_Cola%22.jpg",
-   "title": "Drink \"Favorite Cola\".jpg",
-   "artist": "Будущее Прекрасно",
-   "license": "CC0",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Hmart_-_Fresh_ingredients_for_Korean_food.png/960px-Hmart_-_Fresh_ingredients_for_Korean_food.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hmart_-_Fresh_ingredients_for_Korean_food.png",
+   "title": "Hmart - Fresh ingredients for Korean food.png",
+   "artist": "Curlyrnd",
+   "license": "CC BY-SA 4.0",
    "term": "coca-cola bottle"
   },
   "두부": {
